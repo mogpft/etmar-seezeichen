@@ -1,0 +1,4214 @@
+{
+ "built_at": "2026-11-29T15:41:53Z",
+ "partial": false,
+ "failure": null,
+ "regions": [
+  {
+   "id": "act",
+   "bytes": 19466348,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 31
+  },
+  {
+   "id": "afghanistan",
+   "bytes": 112638089,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.6,
+   "matched": 3
+  },
+  {
+   "id": "albania",
+   "bytes": 54646110,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.3,
+   "matched": 51
+  },
+  {
+   "id": "alberta",
+   "bytes": 352899574,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.3,
+   "matched": 23
+  },
+  {
+   "id": "algeria",
+   "bytes": 302239242,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.6,
+   "matched": 166
+  },
+  {
+   "id": "alps",
+   "bytes": 2342221513,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 44.2,
+   "matched": 3680
+  },
+  {
+   "id": "alsace",
+   "bytes": 132343970,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 178
+  },
+  {
+   "id": "american-oceania",
+   "bytes": 5389966,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 40
+  },
+  {
+   "id": "andalucia",
+   "bytes": 198620591,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.1,
+   "matched": 357
+  },
+  {
+   "id": "andorra",
+   "bytes": 3505840,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 0
+  },
+  {
+   "id": "angola",
+   "bytes": 85558841,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.2,
+   "matched": 25
+  },
+  {
+   "id": "anhui",
+   "bytes": 44076618,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 33
+  },
+  {
+   "id": "antarctica",
+   "bytes": 33097634,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 79
+  },
+  {
+   "id": "aquitaine",
+   "bytes": 297478596,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.7,
+   "matched": 961
+  },
+  {
+   "id": "aragon",
+   "bytes": 96111434,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 8
+  },
+  {
+   "id": "argentina",
+   "bytes": 437050410,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.6,
+   "matched": 1558
+  },
+  {
+   "id": "armenia",
+   "bytes": 53805047,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 1
+  },
+  {
+   "id": "arnsberg-regbez",
+   "bytes": 195434163,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.9,
+   "matched": 72
+  },
+  {
+   "id": "ashmore-cartier",
+   "bytes": 22633,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 0
+  },
+  {
+   "id": "asturias",
+   "bytes": 36827465,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 111
+  },
+  {
+   "id": "austria",
+   "bytes": 816799163,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 15.2,
+   "matched": 950
+  },
+  {
+   "id": "auvergne",
+   "bytes": 157188030,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.1,
+   "matched": 21
+  },
+  {
+   "id": "azerbaijan",
+   "bytes": 47122804,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 8
+  },
+  {
+   "id": "azores",
+   "bytes": 17986589,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 161
+  },
+  {
+   "id": "bahamas",
+   "bytes": 14405264,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 162
+  },
+  {
+   "id": "bangladesh",
+   "bytes": 356255036,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.3,
+   "matched": 29
+  },
+  {
+   "id": "basse-normandie",
+   "bytes": 144754985,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.1,
+   "matched": 498
+  },
+  {
+   "id": "bedfordshire",
+   "bytes": 15248757,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 4
+  },
+  {
+   "id": "beijing",
+   "bytes": 37301177,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 25
+  },
+  {
+   "id": "belarus",
+   "bytes": 352879128,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.9,
+   "matched": 92
+  },
+  {
+   "id": "belgium",
+   "bytes": 700312376,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 14.2,
+   "matched": 840
+  },
+  {
+   "id": "belize",
+   "bytes": 18295847,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 16
+  },
+  {
+   "id": "benin",
+   "bytes": 48352123,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 13
+  },
+  {
+   "id": "berkshire",
+   "bytes": 22703018,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 33
+  },
+  {
+   "id": "berlin",
+   "bytes": 100335203,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.3,
+   "matched": 1198
+  },
+  {
+   "id": "bermuda",
+   "bytes": 2050999,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 54
+  },
+  {
+   "id": "bhutan",
+   "bytes": 23647921,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 1
+  },
+  {
+   "id": "bolivia",
+   "bytes": 175372361,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.6,
+   "matched": 19
+  },
+  {
+   "id": "bosnia-herzegovina",
+   "bytes": 162752949,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.4,
+   "matched": 5
+  },
+  {
+   "id": "botswana",
+   "bytes": 88086243,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.0,
+   "matched": 1
+  },
+  {
+   "id": "bourgogne",
+   "bytes": 201423944,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.1,
+   "matched": 379
+  },
+  {
+   "id": "brandenburg",
+   "bytes": 297936959,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.6,
+   "matched": 4207
+  },
+  {
+   "id": "bremen",
+   "bytes": 21293950,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 377
+  },
+  {
+   "id": "bretagne",
+   "bytes": 331090813,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.5,
+   "matched": 2055
+  },
+  {
+   "id": "bristol",
+   "bytes": 13408094,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 39
+  },
+  {
+   "id": "britain-and-ireland",
+   "bytes": 2650249686,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 52.5,
+   "matched": 10261
+  },
+  {
+   "id": "buckinghamshire",
+   "bytes": 22861337,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 42
+  },
+  {
+   "id": "bulgaria",
+   "bytes": 178816136,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.5,
+   "matched": 328
+  },
+  {
+   "id": "burkina-faso",
+   "bytes": 85298797,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 0
+  },
+  {
+   "id": "burundi",
+   "bytes": 46321259,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 4
+  },
+  {
+   "id": "cambodia",
+   "bytes": 41380034,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 13
+  },
+  {
+   "id": "cambridgeshire",
+   "bytes": 35170874,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 55
+  },
+  {
+   "id": "cameroon",
+   "bytes": 223968738,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.7,
+   "matched": 22
+  },
+  {
+   "id": "canary-islands",
+   "bytes": 60741175,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 255
+  },
+  {
+   "id": "cantabria",
+   "bytes": 35802582,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 112
+  },
+  {
+   "id": "cape-verde",
+   "bytes": 11714274,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 36
+  },
+  {
+   "id": "castilla-la-mancha",
+   "bytes": 107847654,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.1,
+   "matched": 1
+  },
+  {
+   "id": "castilla-y-leon",
+   "bytes": 179520797,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.4,
+   "matched": 5
+  },
+  {
+   "id": "cataluna",
+   "bytes": 274939233,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.8,
+   "matched": 455
+  },
+  {
+   "id": "central-african-republic",
+   "bytes": 99349584,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.2,
+   "matched": 0
+  },
+  {
+   "id": "central-america",
+   "bytes": 795743980,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 16.5,
+   "matched": 2046
+  },
+  {
+   "id": "central-fed-district",
+   "bytes": 888009817,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 17.3,
+   "matched": 583
+  },
+  {
+   "id": "central-zone",
+   "bytes": 352687814,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.0,
+   "matched": 3
+  },
+  {
+   "id": "centre",
+   "bytes": 246180224,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.8,
+   "matched": 42
+  },
+  {
+   "id": "centro",
+   "bytes": 388007096,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.6,
+   "matched": 496
+  },
+  {
+   "id": "centro-oeste",
+   "bytes": 208772469,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.5,
+   "matched": 135
+  },
+  {
+   "id": "ceuta",
+   "bytes": 630876,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 14
+  },
+  {
+   "id": "chad",
+   "bytes": 136034086,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.1,
+   "matched": 3
+  },
+  {
+   "id": "champagne-ardenne",
+   "bytes": 105925678,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.1,
+   "matched": 71
+  },
+  {
+   "id": "cheshire",
+   "bytes": 38875496,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 47
+  },
+  {
+   "id": "chile",
+   "bytes": 352923540,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.2,
+   "matched": 445
+  },
+  {
+   "id": "chongqing",
+   "bytes": 31805612,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 108
+  },
+  {
+   "id": "christmas-island",
+   "bytes": 222788,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 0
+  },
+  {
+   "id": "chubu",
+   "bytes": 523020167,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 10.3,
+   "matched": 219
+  },
+  {
+   "id": "chugoku",
+   "bytes": 239532214,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.8,
+   "matched": 226
+  },
+  {
+   "id": "cocos-islands",
+   "bytes": 265291,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 6
+  },
+  {
+   "id": "colombia",
+   "bytes": 335251613,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.8,
+   "matched": 127
+  },
+  {
+   "id": "comores",
+   "bytes": 3998757,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 9
+  },
+  {
+   "id": "congo-brazzaville",
+   "bytes": 32666385,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 20
+  },
+  {
+   "id": "congo-democratic-republic",
+   "bytes": 416769033,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.1,
+   "matched": 44
+  },
+  {
+   "id": "cook-islands",
+   "bytes": 974557,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 12
+  },
+  {
+   "id": "coral-sea-islands",
+   "bytes": 182493,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 0
+  },
+  {
+   "id": "cornwall",
+   "bytes": 35261261,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 149
+  },
+  {
+   "id": "corse",
+   "bytes": 34550163,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 165
+  },
+  {
+   "id": "costa-rica",
+   "bytes": 39214186,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 40
+  },
+  {
+   "id": "crimean-fed-district",
+   "bytes": 40830830,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 208
+  },
+  {
+   "id": "croatia",
+   "bytes": 202504146,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.3,
+   "matched": 1718
+  },
+  {
+   "id": "cuba",
+   "bytes": 63372182,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.3,
+   "matched": 201
+  },
+  {
+   "id": "cumbria",
+   "bytes": 45954075,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 66
+  },
+  {
+   "id": "cyprus",
+   "bytes": 37973373,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 230
+  },
+  {
+   "id": "dach",
+   "bytes": 6290999731,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 120.1,
+   "matched": 29266
+  },
+  {
+   "id": "denmark",
+   "bytes": 498704054,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.5,
+   "matched": 6755
+  },
+  {
+   "id": "derbyshire",
+   "bytes": 44294166,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 19
+  },
+  {
+   "id": "detmold-regbez",
+   "bytes": 137485839,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.8,
+   "matched": 110
+  },
+  {
+   "id": "devon",
+   "bytes": 58728271,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.3,
+   "matched": 201
+  },
+  {
+   "id": "djibouti",
+   "bytes": 7032456,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 18
+  },
+  {
+   "id": "dolnoslaskie",
+   "bytes": 182783277,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.7,
+   "matched": 54
+  },
+  {
+   "id": "dorset",
+   "bytes": 30368531,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 368
+  },
+  {
+   "id": "drenthe",
+   "bytes": 63989124,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.3,
+   "matched": 36
+  },
+  {
+   "id": "duesseldorf-regbez",
+   "bytes": 217756058,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.8,
+   "matched": 1560
+  },
+  {
+   "id": "durham",
+   "bytes": 23915961,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 34
+  },
+  {
+   "id": "east-sussex",
+   "bytes": 22515026,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 42
+  },
+  {
+   "id": "east-timor",
+   "bytes": 17799873,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 8
+  },
+  {
+   "id": "east-yorkshire-with-hull",
+   "bytes": 19482274,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 196
+  },
+  {
+   "id": "eastern-zone",
+   "bytes": 247909903,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.0,
+   "matched": 143
+  },
+  {
+   "id": "ecuador",
+   "bytes": 126168337,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.6,
+   "matched": 90
+  },
+  {
+   "id": "egypt",
+   "bytes": 179331210,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.2,
+   "matched": 869
+  },
+  {
+   "id": "el-salvador",
+   "bytes": 35244152,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 8
+  },
+  {
+   "id": "equatorial-guinea",
+   "bytes": 6557954,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 8
+  },
+  {
+   "id": "eritrea",
+   "bytes": 32336568,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 20
+  },
+  {
+   "id": "essex",
+   "bytes": 50303669,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 243
+  },
+  {
+   "id": "estonia",
+   "bytes": 124845830,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.8,
+   "matched": 856
+  },
+  {
+   "id": "ethiopia",
+   "bytes": 140679739,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.2,
+   "matched": 11
+  },
+  {
+   "id": "extremadura",
+   "bytes": 40394436,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 25
+  },
+  {
+   "id": "falklands",
+   "bytes": 5542127,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 25
+  },
+  {
+   "id": "far-eastern-fed-district",
+   "bytes": 402828437,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.7,
+   "matched": 814
+  },
+  {
+   "id": "faroe-islands",
+   "bytes": 7747825,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 58
+  },
+  {
+   "id": "fiji",
+   "bytes": 17259447,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 152
+  },
+  {
+   "id": "finland",
+   "bytes": 778750686,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 15.4,
+   "matched": 33305
+  },
+  {
+   "id": "flevoland",
+   "bytes": 36677214,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 2028
+  },
+  {
+   "id": "franche-comte",
+   "bytes": 125296852,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.4,
+   "matched": 80
+  },
+  {
+   "id": "freiburg-regbez",
+   "bytes": 160810319,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.2,
+   "matched": 511
+  },
+  {
+   "id": "friesland",
+   "bytes": 89308780,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.3,
+   "matched": 3289
+  },
+  {
+   "id": "fujian",
+   "bytes": 42666144,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 633
+  },
+  {
+   "id": "gabon",
+   "bytes": 25701718,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 19
+  },
+  {
+   "id": "galicia",
+   "bytes": 112692835,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.3,
+   "matched": 362
+  },
+  {
+   "id": "gansu",
+   "bytes": 64211704,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 3
+  },
+  {
+   "id": "gcc-states",
+   "bytes": 258233399,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.4,
+   "matched": 926
+  },
+  {
+   "id": "gelderland",
+   "bytes": 196040017,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.9,
+   "matched": 5384
+  },
+  {
+   "id": "georgia",
+   "bytes": 103036534,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.0,
+   "matched": 36
+  },
+  {
+   "id": "ghana",
+   "bytes": 117297487,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.5,
+   "matched": 21
+  },
+  {
+   "id": "gloucestershire",
+   "bytes": 41888826,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 16
+  },
+  {
+   "id": "greater-london",
+   "bytes": 130670688,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.9,
+   "matched": 359
+  },
+  {
+   "id": "greater-manchester",
+   "bytes": 52162175,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 11
+  },
+  {
+   "id": "greece",
+   "bytes": 343625499,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.0,
+   "matched": 1861
+  },
+  {
+   "id": "greenland",
+   "bytes": 26258803,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 98
+  },
+  {
+   "id": "groningen",
+   "bytes": 56830925,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.3,
+   "matched": 1066
+  },
+  {
+   "id": "guadeloupe",
+   "bytes": 24800273,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 172
+  },
+  {
+   "id": "guangdong",
+   "bytes": 176357086,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.1,
+   "matched": 3884
+  },
+  {
+   "id": "guangxi",
+   "bytes": 56481013,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 413
+  },
+  {
+   "id": "guatemala",
+   "bytes": 131439845,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.8,
+   "matched": 21
+  },
+  {
+   "id": "guernsey-jersey",
+   "bytes": 3930337,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 168
+  },
+  {
+   "id": "guinea",
+   "bytes": 118666874,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 57
+  },
+  {
+   "id": "guinea-bissau",
+   "bytes": 11175370,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 64
+  },
+  {
+   "id": "guizhou",
+   "bytes": 29244757,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 9
+  },
+  {
+   "id": "guyana",
+   "bytes": 15580665,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 11
+  },
+  {
+   "id": "guyane",
+   "bytes": 14457254,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 117
+  },
+  {
+   "id": "hainan",
+   "bytes": 9995808,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 337
+  },
+  {
+   "id": "haiti-and-domrep",
+   "bytes": 88873190,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 60
+  },
+  {
+   "id": "hamburg",
+   "bytes": 54273693,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 633
+  },
+  {
+   "id": "hampshire",
+   "bytes": 62693460,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.5,
+   "matched": 1084
+  },
+  {
+   "id": "haute-normandie",
+   "bytes": 107767232,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.1,
+   "matched": 362
+  },
+  {
+   "id": "heard-mcdonald",
+   "bytes": 99013,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 1
+  },
+  {
+   "id": "hebei",
+   "bytes": 109195430,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.2,
+   "matched": 670
+  },
+  {
+   "id": "heilongjiang",
+   "bytes": 37346513,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 14
+  },
+  {
+   "id": "henan",
+   "bytes": 51873669,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 31
+  },
+  {
+   "id": "herefordshire",
+   "bytes": 11297079,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 0
+  },
+  {
+   "id": "hertfordshire",
+   "bytes": 39620625,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 6
+  },
+  {
+   "id": "hessen",
+   "bytes": 348607601,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.9,
+   "matched": 773
+  },
+  {
+   "id": "hokkaido",
+   "bytes": 190188454,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.0,
+   "matched": 160
+  },
+  {
+   "id": "honduras",
+   "bytes": 74404554,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.6,
+   "matched": 11
+  },
+  {
+   "id": "hong-kong",
+   "bytes": 37980286,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 608
+  },
+  {
+   "id": "hubei",
+   "bytes": 56692695,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.3,
+   "matched": 41
+  },
+  {
+   "id": "hunan",
+   "bytes": 51762844,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 23
+  },
+  {
+   "id": "hungary",
+   "bytes": 331567163,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.8,
+   "matched": 1037
+  },
+  {
+   "id": "iceland",
+   "bytes": 65011087,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 266
+  },
+  {
+   "id": "ile-de-clipperton",
+   "bytes": 42766,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 2
+  },
+  {
+   "id": "ile-de-france",
+   "bytes": 340916960,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.9,
+   "matched": 675
+  },
+  {
+   "id": "inner-mongolia",
+   "bytes": 42812586,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 4
+  },
+  {
+   "id": "interior-admreg",
+   "bytes": 162603230,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 4
+  },
+  {
+   "id": "iran",
+   "bytes": 230210617,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.4,
+   "matched": 174
+  },
+  {
+   "id": "iraq",
+   "bytes": 92023860,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 28
+  },
+  {
+   "id": "ireland-and-northern-ireland",
+   "bytes": 419162735,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.9,
+   "matched": 2951
+  },
+  {
+   "id": "island-admreg",
+   "bytes": 110571681,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.3,
+   "matched": 397
+  },
+  {
+   "id": "islas-baleares",
+   "bytes": 46962628,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 825
+  },
+  {
+   "id": "isle-of-man",
+   "bytes": 6133418,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 50
+  },
+  {
+   "id": "isle-of-wight",
+   "bytes": 9109433,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 274
+  },
+  {
+   "id": "isole",
+   "bytes": 216683584,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.6,
+   "matched": 993
+  },
+  {
+   "id": "israel-and-palestine",
+   "bytes": 121983309,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.4,
+   "matched": 74
+  },
+  {
+   "id": "ivory-coast",
+   "bytes": 85692048,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.3,
+   "matched": 23
+  },
+  {
+   "id": "jamaica",
+   "bytes": 38673625,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 47
+  },
+  {
+   "id": "java",
+   "bytes": 899751845,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 19.9,
+   "matched": 242
+  },
+  {
+   "id": "jiangsu",
+   "bytes": 80852647,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.7,
+   "matched": 785
+  },
+  {
+   "id": "jiangxi",
+   "bytes": 50591624,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 29
+  },
+  {
+   "id": "jihocesky",
+   "bytes": 97361033,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 41
+  },
+  {
+   "id": "jihomoravsky",
+   "bytes": 92198944,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 21
+  },
+  {
+   "id": "jilin",
+   "bytes": 28552290,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 3
+  },
+  {
+   "id": "jordan",
+   "bytes": 31884754,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 22
+  },
+  {
+   "id": "kalimantan",
+   "bytes": 147707955,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.2,
+   "matched": 168
+  },
+  {
+   "id": "kaliningrad",
+   "bytes": 29351387,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 205
+  },
+  {
+   "id": "kansai",
+   "bytes": 356594914,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.7,
+   "matched": 294
+  },
+  {
+   "id": "kanto",
+   "bytes": 526343534,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 11.1,
+   "matched": 418
+  },
+  {
+   "id": "karlovarsky",
+   "bytes": 30945389,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 0
+  },
+  {
+   "id": "karlsruhe-regbez",
+   "bytes": 155623664,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.3,
+   "matched": 515
+  },
+  {
+   "id": "kazakhstan",
+   "bytes": 227413346,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.7,
+   "matched": 39
+  },
+  {
+   "id": "kent",
+   "bytes": 54587581,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.3,
+   "matched": 520
+  },
+  {
+   "id": "kenya",
+   "bytes": 352814501,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.7,
+   "matched": 18
+  },
+  {
+   "id": "kiribati",
+   "bytes": 2454067,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 10
+  },
+  {
+   "id": "kitikmeot",
+   "bytes": 420189329,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.7,
+   "matched": 1
+  },
+  {
+   "id": "kivalliq",
+   "bytes": 490933112,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.8,
+   "matched": 5
+  },
+  {
+   "id": "koeln-regbez",
+   "bytes": 225625172,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.5,
+   "matched": 337
+  },
+  {
+   "id": "kootenay-admreg",
+   "bytes": 63787365,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 12
+  },
+  {
+   "id": "kosovo",
+   "bytes": 30896125,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 0
+  },
+  {
+   "id": "kralovehradecky",
+   "bytes": 60412608,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 6
+  },
+  {
+   "id": "kujawsko-pomorskie",
+   "bytes": 105988300,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.2,
+   "matched": 71
+  },
+  {
+   "id": "kyrgyzstan",
+   "bytes": 77442712,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.7,
+   "matched": 13
+  },
+  {
+   "id": "kyushu",
+   "bytes": 318883346,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.5,
+   "matched": 451
+  },
+  {
+   "id": "la-rioja",
+   "bytes": 14603225,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 2
+  },
+  {
+   "id": "lancashire",
+   "bytes": 42814262,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 69
+  },
+  {
+   "id": "languedoc-roussillon",
+   "bytes": 271433413,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.5,
+   "matched": 524
+  },
+  {
+   "id": "laos",
+   "bytes": 54234098,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 16
+  },
+  {
+   "id": "latvia",
+   "bytes": 141957975,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.9,
+   "matched": 361
+  },
+  {
+   "id": "lebanon",
+   "bytes": 52747525,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 47
+  },
+  {
+   "id": "leicestershire",
+   "bytes": 20755568,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 24
+  },
+  {
+   "id": "lesotho",
+   "bytes": 127751642,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.6,
+   "matched": 0
+  },
+  {
+   "id": "liaoning",
+   "bytes": 28846587,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 408
+  },
+  {
+   "id": "liberecky",
+   "bytes": 47176674,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 1
+  },
+  {
+   "id": "liberia",
+   "bytes": 37332667,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 15
+  },
+  {
+   "id": "libya",
+   "bytes": 76784480,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.6,
+   "matched": 114
+  },
+  {
+   "id": "liechtenstein",
+   "bytes": 3528572,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 0
+  },
+  {
+   "id": "limburg",
+   "bytes": 101002230,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.0,
+   "matched": 1319
+  },
+  {
+   "id": "limousin",
+   "bytes": 99339215,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 25
+  },
+  {
+   "id": "lincolnshire",
+   "bytes": 43412392,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 181
+  },
+  {
+   "id": "lithuania",
+   "bytes": 224535466,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.5,
+   "matched": 359
+  },
+  {
+   "id": "lodzkie",
+   "bytes": 133109850,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.8,
+   "matched": 19
+  },
+  {
+   "id": "lorraine",
+   "bytes": 172325791,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.4,
+   "matched": 128
+  },
+  {
+   "id": "lubelskie",
+   "bytes": 139937423,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.9,
+   "matched": 31
+  },
+  {
+   "id": "lubuskie",
+   "bytes": 63330786,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 190
+  },
+  {
+   "id": "luxembourg",
+   "bytes": 48050427,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 71
+  },
+  {
+   "id": "macau",
+   "bytes": 2969471,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 142
+  },
+  {
+   "id": "macedonia",
+   "bytes": 29988090,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 7
+  },
+  {
+   "id": "madagascar",
+   "bytes": 392518977,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.5,
+   "matched": 59
+  },
+  {
+   "id": "madrid",
+   "bytes": 85884942,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.7,
+   "matched": 9
+  },
+  {
+   "id": "malawi",
+   "bytes": 156848985,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.3,
+   "matched": 17
+  },
+  {
+   "id": "malaysia-singapore-brunei",
+   "bytes": 253961628,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.2,
+   "matched": 600
+  },
+  {
+   "id": "maldives",
+   "bytes": 3676555,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 181
+  },
+  {
+   "id": "mali",
+   "bytes": 174055904,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.8,
+   "matched": 8
+  },
+  {
+   "id": "malopolskie",
+   "bytes": 204221713,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.3,
+   "matched": 96
+  },
+  {
+   "id": "malta",
+   "bytes": 9012221,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 32
+  },
+  {
+   "id": "maluku",
+   "bytes": 26827272,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 178
+  },
+  {
+   "id": "manitoba",
+   "bytes": 216998202,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.9,
+   "matched": 165
+  },
+  {
+   "id": "marshall-islands",
+   "bytes": 3902442,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 14
+  },
+  {
+   "id": "martinique",
+   "bytes": 20388099,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 118
+  },
+  {
+   "id": "mauritania",
+   "bytes": 31063283,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 27
+  },
+  {
+   "id": "mauritius",
+   "bytes": 9454241,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 45
+  },
+  {
+   "id": "mayotte",
+   "bytes": 10981343,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 10
+  },
+  {
+   "id": "mazowieckie",
+   "bytes": 303020510,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.4,
+   "matched": 210
+  },
+  {
+   "id": "mecklenburg-vorpommern",
+   "bytes": 129016280,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.9,
+   "matched": 3335
+  },
+  {
+   "id": "melilla",
+   "bytes": 800833,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 15
+  },
+  {
+   "id": "merseyside",
+   "bytes": 25619198,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 109
+  },
+  {
+   "id": "mexico",
+   "bytes": 649844868,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 12.4,
+   "matched": 275
+  },
+  {
+   "id": "micronesia",
+   "bytes": 1987639,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 82
+  },
+  {
+   "id": "midi-pyrenees",
+   "bytes": 365273229,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.9,
+   "matched": 103
+  },
+  {
+   "id": "mittelfranken",
+   "bytes": 96437248,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 299
+  },
+  {
+   "id": "moldova",
+   "bytes": 101605996,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.1,
+   "matched": 5
+  },
+  {
+   "id": "monaco",
+   "bytes": 705197,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 8
+  },
+  {
+   "id": "mongolia",
+   "bytes": 62531070,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 2
+  },
+  {
+   "id": "montenegro",
+   "bytes": 34830889,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 86
+  },
+  {
+   "id": "moravskoslezky",
+   "bytes": 80726269,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.6,
+   "matched": 8
+  },
+  {
+   "id": "morocco",
+   "bytes": 244834710,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.8,
+   "matched": 224
+  },
+  {
+   "id": "mozambique",
+   "bytes": 256679773,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.7,
+   "matched": 45
+  },
+  {
+   "id": "muenster-regbez",
+   "bytes": 141160925,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.0,
+   "matched": 96
+  },
+  {
+   "id": "murcia",
+   "bytes": 35429218,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 119
+  },
+  {
+   "id": "myanmar",
+   "bytes": 289545107,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.3,
+   "matched": 60
+  },
+  {
+   "id": "namibia",
+   "bytes": 55197337,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 27
+  },
+  {
+   "id": "nauru",
+   "bytes": 268021,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 4
+  },
+  {
+   "id": "navarra",
+   "bytes": 37731583,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 0
+  },
+  {
+   "id": "nepal",
+   "bytes": 415279340,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.8,
+   "matched": 2
+  },
+  {
+   "id": "new-brunswick",
+   "bytes": 66686886,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 232
+  },
+  {
+   "id": "new-caledonia",
+   "bytes": 14275382,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 63
+  },
+  {
+   "id": "new-south-wales",
+   "bytes": 272340814,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.9,
+   "matched": 1622
+  },
+  {
+   "id": "new-zealand",
+   "bytes": 406731272,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.0,
+   "matched": 3098
+  },
+  {
+   "id": "newfoundland-and-labrador",
+   "bytes": 259782038,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.8,
+   "matched": 333
+  },
+  {
+   "id": "nicaragua",
+   "bytes": 62584217,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.5,
+   "matched": 124
+  },
+  {
+   "id": "niederbayern",
+   "bytes": 95690872,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 461
+  },
+  {
+   "id": "niedersachsen",
+   "bytes": 511287816,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 10.7,
+   "matched": 5424
+  },
+  {
+   "id": "niger",
+   "bytes": 80912469,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.7,
+   "matched": 2
+  },
+  {
+   "id": "nigeria",
+   "bytes": 719171097,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 16.3,
+   "matched": 20
+  },
+  {
+   "id": "ningxia",
+   "bytes": 8447903,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 1
+  },
+  {
+   "id": "niue",
+   "bytes": 425475,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 8
+  },
+  {
+   "id": "noord-brabant",
+   "bytes": 207774890,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.4,
+   "matched": 1415
+  },
+  {
+   "id": "noord-holland",
+   "bytes": 190801694,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.4,
+   "matched": 2451
+  },
+  {
+   "id": "norcal",
+   "bytes": 657404899,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 12.8,
+   "matched": 692
+  },
+  {
+   "id": "nord-est",
+   "bytes": 627816478,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 12.4,
+   "matched": 950
+  },
+  {
+   "id": "nord-norge",
+   "bytes": 407606059,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.6,
+   "matched": 8075
+  },
+  {
+   "id": "nord-ovest",
+   "bytes": 596428384,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 11.6,
+   "matched": 708
+  },
+  {
+   "id": "nord-pas-de-calais",
+   "bytes": 242206555,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.9,
+   "matched": 216
+  },
+  {
+   "id": "nordeste",
+   "bytes": 446261275,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.5,
+   "matched": 609
+  },
+  {
+   "id": "norfolk",
+   "bytes": 47362133,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 88
+  },
+  {
+   "id": "norfolk-island",
+   "bytes": 336633,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 1
+  },
+  {
+   "id": "norte",
+   "bytes": 161822324,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.4,
+   "matched": 399
+  },
+  {
+   "id": "north-admreg",
+   "bytes": 761009337,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 11.1,
+   "matched": 29
+  },
+  {
+   "id": "north-caucasus-fed-district",
+   "bytes": 129892328,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 44
+  },
+  {
+   "id": "north-eastern-zone",
+   "bytes": 110309560,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.3,
+   "matched": 5
+  },
+  {
+   "id": "north-korea",
+   "bytes": 93550201,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 150
+  },
+  {
+   "id": "north-yorkshire",
+   "bytes": 62031190,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 40
+  },
+  {
+   "id": "northamptonshire",
+   "bytes": 23355404,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 31
+  },
+  {
+   "id": "northern-territory",
+   "bytes": 17862914,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 16
+  },
+  {
+   "id": "northern-zone",
+   "bytes": 225491309,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.1,
+   "matched": 9
+  },
+  {
+   "id": "northumberland",
+   "bytes": 26324644,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 73
+  },
+  {
+   "id": "northwest-territories",
+   "bytes": 398831476,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.4,
+   "matched": 4
+  },
+  {
+   "id": "nottinghamshire",
+   "bytes": 38863794,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 12
+  },
+  {
+   "id": "nova-scotia",
+   "bytes": 99816014,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 241
+  },
+  {
+   "id": "nusa-tenggara",
+   "bytes": 177622877,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.0,
+   "matched": 445
+  },
+  {
+   "id": "oberbayern",
+   "bytes": 260984422,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.4,
+   "matched": 504
+  },
+  {
+   "id": "oberfranken",
+   "bytes": 94957730,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 70
+  },
+  {
+   "id": "oberpfalz",
+   "bytes": 85849833,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.7,
+   "matched": 173
+  },
+  {
+   "id": "okanagan-admreg",
+   "bytes": 44910844,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 33
+  },
+  {
+   "id": "olomoucky",
+   "bytes": 58554065,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 3
+  },
+  {
+   "id": "ontario",
+   "bytes": 1016513032,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 18.8,
+   "matched": 1273
+  },
+  {
+   "id": "opolskie",
+   "bytes": 55227235,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 14
+  },
+  {
+   "id": "ostlandet",
+   "bytes": 456543928,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.3,
+   "matched": 2765
+  },
+  {
+   "id": "overijssel",
+   "bytes": 114663607,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.4,
+   "matched": 1938
+  },
+  {
+   "id": "oxfordshire",
+   "bytes": 28315213,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 35
+  },
+  {
+   "id": "pais-vasco",
+   "bytes": 69527330,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.5,
+   "matched": 180
+  },
+  {
+   "id": "pakistan",
+   "bytes": 158344933,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.3,
+   "matched": 33
+  },
+  {
+   "id": "palau",
+   "bytes": 822901,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 18
+  },
+  {
+   "id": "panama",
+   "bytes": 36828605,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.9,
+   "matched": 465
+  },
+  {
+   "id": "papua",
+   "bytes": 36433811,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 54
+  },
+  {
+   "id": "papua-new-guinea",
+   "bytes": 54699201,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 48
+  },
+  {
+   "id": "paraguay",
+   "bytes": 154740468,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.5,
+   "matched": 172
+  },
+  {
+   "id": "pardubicky",
+   "bytes": 55437036,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 5
+  },
+  {
+   "id": "pays-de-la-loire",
+   "bytes": 374643176,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.0,
+   "matched": 943
+  },
+  {
+   "id": "peru",
+   "bytes": 258534331,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.3,
+   "matched": 188
+  },
+  {
+   "id": "philippines",
+   "bytes": 615498109,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 12.9,
+   "matched": 777
+  },
+  {
+   "id": "picardie",
+   "bytes": 133768505,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.8,
+   "matched": 122
+  },
+  {
+   "id": "pitcairn-islands",
+   "bytes": 115703,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 2
+  },
+  {
+   "id": "plzensky",
+   "bytes": 72073921,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 5
+  },
+  {
+   "id": "podkarpackie",
+   "bytes": 155982425,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.2,
+   "matched": 35
+  },
+  {
+   "id": "podlaskie",
+   "bytes": 78105854,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.7,
+   "matched": 61
+  },
+  {
+   "id": "poitou-charentes",
+   "bytes": 231637498,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.2,
+   "matched": 329
+  },
+  {
+   "id": "polynesie-francaise",
+   "bytes": 15677293,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 168
+  },
+  {
+   "id": "pomorskie",
+   "bytes": 118835578,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 471
+  },
+  {
+   "id": "portugal",
+   "bytes": 429793361,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.5,
+   "matched": 962
+  },
+  {
+   "id": "praha",
+   "bytes": 45198596,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 62
+  },
+  {
+   "id": "prince-edward-island",
+   "bytes": 11621718,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 41
+  },
+  {
+   "id": "provence-alpes-cote-d-azur",
+   "bytes": 392524491,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.9,
+   "matched": 1089
+  },
+  {
+   "id": "qikiqtaaluk",
+   "bytes": 614616386,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.5,
+   "matched": 2
+  },
+  {
+   "id": "qinghai",
+   "bytes": 33592892,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 1
+  },
+  {
+   "id": "quebec",
+   "bytes": 1169635413,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 18.1,
+   "matched": 534
+  },
+  {
+   "id": "queensland",
+   "bytes": 200369606,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.2,
+   "matched": 1904
+  },
+  {
+   "id": "reunion",
+   "bytes": 34613168,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 50
+  },
+  {
+   "id": "rheinland-pfalz",
+   "bytes": 277104852,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.6,
+   "matched": 1769
+  },
+  {
+   "id": "rhone-alpes",
+   "bytes": 534309363,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.9,
+   "matched": 706
+  },
+  {
+   "id": "romania",
+   "bytes": 334343629,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.6,
+   "matched": 615
+  },
+  {
+   "id": "rutland",
+   "bytes": 1957040,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 0
+  },
+  {
+   "id": "rwanda",
+   "bytes": 69427150,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.5,
+   "matched": 3
+  },
+  {
+   "id": "saarland",
+   "bytes": 55212356,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 63
+  },
+  {
+   "id": "sachsen",
+   "bytes": 270418204,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.4,
+   "matched": 1020
+  },
+  {
+   "id": "sachsen-anhalt",
+   "bytes": 177961086,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.7,
+   "matched": 2255
+  },
+  {
+   "id": "saint-helena-ascension-and-tristan-da-cunha",
+   "bytes": 902551,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 8
+  },
+  {
+   "id": "samoa",
+   "bytes": 3465906,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 51
+  },
+  {
+   "id": "sao-tome-and-principe",
+   "bytes": 1268923,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 1
+  },
+  {
+   "id": "saskatchewan",
+   "bytes": 118425183,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.2,
+   "matched": 25
+  },
+  {
+   "id": "schleswig-holstein",
+   "bytes": 159637087,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.6,
+   "matched": 3841
+  },
+  {
+   "id": "schwaben",
+   "bytes": 128746753,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.6,
+   "matched": 148
+  },
+  {
+   "id": "scotland",
+   "bytes": 330831126,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.9,
+   "matched": 1299
+  },
+  {
+   "id": "sea",
+   "bytes": 3698494608,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 74.7,
+   "matched": 3622
+  },
+  {
+   "id": "senegal-and-gambia",
+   "bytes": 105665317,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 113
+  },
+  {
+   "id": "serbia",
+   "bytes": 243204253,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.0,
+   "matched": 428
+  },
+  {
+   "id": "seychelles",
+   "bytes": 2776744,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 8
+  },
+  {
+   "id": "shaanxi",
+   "bytes": 111170169,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.2,
+   "matched": 5
+  },
+  {
+   "id": "shandong",
+   "bytes": 72422932,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.6,
+   "matched": 775
+  },
+  {
+   "id": "shanghai",
+   "bytes": 26224512,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 369
+  },
+  {
+   "id": "shanxi",
+   "bytes": 32394141,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 19
+  },
+  {
+   "id": "shikoku",
+   "bytes": 92532289,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 221
+  },
+  {
+   "id": "shropshire",
+   "bytes": 25359397,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 16
+  },
+  {
+   "id": "siberian-fed-district",
+   "bytes": 591708588,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 12.5,
+   "matched": 1795
+  },
+  {
+   "id": "sichuan",
+   "bytes": 109429311,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.2,
+   "matched": 62
+  },
+  {
+   "id": "sierra-leone",
+   "bytes": 46353324,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 6
+  },
+  {
+   "id": "slaskie",
+   "bytes": 187354786,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.9,
+   "matched": 60
+  },
+  {
+   "id": "slovakia",
+   "bytes": 349432380,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.8,
+   "matched": 289
+  },
+  {
+   "id": "slovenia",
+   "bytes": 314769218,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.1,
+   "matched": 107
+  },
+  {
+   "id": "socal",
+   "bytes": 673822357,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 13.5,
+   "matched": 760
+  },
+  {
+   "id": "solomon-islands",
+   "bytes": 12035470,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.3,
+   "matched": 26
+  },
+  {
+   "id": "somalia",
+   "bytes": 164863363,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.5,
+   "matched": 14
+  },
+  {
+   "id": "somerset",
+   "bytes": 50371338,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 56
+  },
+  {
+   "id": "sorlandet",
+   "bytes": 77180246,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.7,
+   "matched": 1340
+  },
+  {
+   "id": "south-africa",
+   "bytes": 425253551,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.6,
+   "matched": 309
+  },
+  {
+   "id": "south-australia",
+   "bytes": 68729018,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.5,
+   "matched": 155
+  },
+  {
+   "id": "south-fed-district",
+   "bytes": 318283800,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.4,
+   "matched": 432
+  },
+  {
+   "id": "south-korea",
+   "bytes": 293089112,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.9,
+   "matched": 1712
+  },
+  {
+   "id": "south-sudan",
+   "bytes": 139589794,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.4,
+   "matched": 2
+  },
+  {
+   "id": "south-yorkshire",
+   "bytes": 31282646,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 6
+  },
+  {
+   "id": "southcoast-admreg",
+   "bytes": 118222522,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.5,
+   "matched": 326
+  },
+  {
+   "id": "southern-zone",
+   "bytes": 560605791,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 11.2,
+   "matched": 134
+  },
+  {
+   "id": "sri-lanka",
+   "bytes": 144842606,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.2,
+   "matched": 51
+  },
+  {
+   "id": "staffordshire",
+   "bytes": 31157494,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 40
+  },
+  {
+   "id": "stredocesky",
+   "bytes": 182333242,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.6,
+   "matched": 102
+  },
+  {
+   "id": "stuttgart-regbez",
+   "bytes": 212856441,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.1,
+   "matched": 264
+  },
+  {
+   "id": "sud",
+   "bytes": 424604346,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.5,
+   "matched": 562
+  },
+  {
+   "id": "sudan",
+   "bytes": 207354098,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.6,
+   "matched": 40
+  },
+  {
+   "id": "sudeste",
+   "bytes": 864591317,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 18.0,
+   "matched": 2072
+  },
+  {
+   "id": "suffolk",
+   "bytes": 33732744,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 135
+  },
+  {
+   "id": "sul",
+   "bytes": 431711961,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.9,
+   "matched": 735
+  },
+  {
+   "id": "sulawesi",
+   "bytes": 158498580,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.5,
+   "matched": 474
+  },
+  {
+   "id": "sumatra",
+   "bytes": 283479134,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.9,
+   "matched": 256
+  },
+  {
+   "id": "suriname",
+   "bytes": 21450296,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 16
+  },
+  {
+   "id": "surrey",
+   "bytes": 43503090,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 9
+  },
+  {
+   "id": "svalbard-janmayen",
+   "bytes": 3206681,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 74
+  },
+  {
+   "id": "swaziland",
+   "bytes": 30866582,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.7,
+   "matched": 1
+  },
+  {
+   "id": "sweden",
+   "bytes": 1028207502,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 19.7,
+   "matched": 10279
+  },
+  {
+   "id": "swietokrzyskie",
+   "bytes": 89126903,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 15
+  },
+  {
+   "id": "switzerland",
+   "bytes": 552346383,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 10.7,
+   "matched": 1765
+  },
+  {
+   "id": "syria",
+   "bytes": 83776552,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 35
+  },
+  {
+   "id": "taiwan",
+   "bytes": 329011632,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.0,
+   "matched": 621
+  },
+  {
+   "id": "tajikistan",
+   "bytes": 48745161,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 1
+  },
+  {
+   "id": "tanzania",
+   "bytes": 706919934,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 15.3,
+   "matched": 63
+  },
+  {
+   "id": "tasmania",
+   "bytes": 54411038,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 174
+  },
+  {
+   "id": "thailand",
+   "bytes": 331018649,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.4,
+   "matched": 214
+  },
+  {
+   "id": "thueringen",
+   "bytes": 160725617,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.1,
+   "matched": 10
+  },
+  {
+   "id": "tianjin",
+   "bytes": 15225127,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.4,
+   "matched": 193
+  },
+  {
+   "id": "tibet",
+   "bytes": 51147977,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 5
+  },
+  {
+   "id": "togo",
+   "bytes": 62464849,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 5
+  },
+  {
+   "id": "tohoku",
+   "bytes": 313365189,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.0,
+   "matched": 131
+  },
+  {
+   "id": "tokelau",
+   "bytes": 145307,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 2
+  },
+  {
+   "id": "tonga",
+   "bytes": 3719247,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 123
+  },
+  {
+   "id": "trondelag",
+   "bytes": 183373111,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.5,
+   "matched": 3130
+  },
+  {
+   "id": "tuebingen-regbez",
+   "bytes": 129186651,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.6,
+   "matched": 244
+  },
+  {
+   "id": "tunisia",
+   "bytes": 85007530,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.7,
+   "matched": 238
+  },
+  {
+   "id": "turkey",
+   "bytes": 655042643,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 13.1,
+   "matched": 1112
+  },
+  {
+   "id": "turkmenistan",
+   "bytes": 25210745,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 37
+  },
+  {
+   "id": "tuvalu",
+   "bytes": 369942,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 7
+  },
+  {
+   "id": "tyne-and-wear",
+   "bytes": 19641831,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 23
+  },
+  {
+   "id": "uganda",
+   "bytes": 372288050,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.9,
+   "matched": 98
+  },
+  {
+   "id": "ukraine",
+   "bytes": 886031591,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 17.2,
+   "matched": 788
+  },
+  {
+   "id": "unterfranken",
+   "bytes": 104779696,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.0,
+   "matched": 629
+  },
+  {
+   "id": "ural-fed-district",
+   "bytes": 397965750,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.6,
+   "matched": 61
+  },
+  {
+   "id": "uruguay",
+   "bytes": 56668281,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 497
+  },
+  {
+   "id": "us-midwest",
+   "bytes": 2544035525,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 49.3,
+   "matched": 3339
+  },
+  {
+   "id": "us-northeast",
+   "bytes": 1814395194,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 34.7,
+   "matched": 3985
+  },
+  {
+   "id": "us-pacific",
+   "bytes": 172637212,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.7,
+   "matched": 424
+  },
+  {
+   "id": "us-south",
+   "bytes": 4171961817,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 80.8,
+   "matched": 4787
+  },
+  {
+   "id": "us-west",
+   "bytes": 3441940036,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 66.4,
+   "matched": 3863
+  },
+  {
+   "id": "us/alabama",
+   "bytes": 152771633,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.2,
+   "matched": 88
+  },
+  {
+   "id": "us/alaska",
+   "bytes": 144391388,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.0,
+   "matched": 266
+  },
+  {
+   "id": "us/arizona",
+   "bytes": 306217732,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.6,
+   "matched": 28
+  },
+  {
+   "id": "us/arkansas",
+   "bytes": 100994392,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.1,
+   "matched": 48
+  },
+  {
+   "id": "us/colorado",
+   "bytes": 389686919,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.7,
+   "matched": 26
+  },
+  {
+   "id": "us/connecticut",
+   "bytes": 217724449,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.0,
+   "matched": 417
+  },
+  {
+   "id": "us/delaware",
+   "bytes": 22307163,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 46
+  },
+  {
+   "id": "us/district-of-columbia",
+   "bytes": 21070958,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 46
+  },
+  {
+   "id": "us/florida",
+   "bytes": 662365549,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 14.3,
+   "matched": 1399
+  },
+  {
+   "id": "us/georgia",
+   "bytes": 359132183,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.2,
+   "matched": 150
+  },
+  {
+   "id": "us/hawaii",
+   "bytes": 27742688,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 156
+  },
+  {
+   "id": "us/idaho",
+   "bytes": 130903067,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.6,
+   "matched": 28
+  },
+  {
+   "id": "us/illinois",
+   "bytes": 364520109,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.1,
+   "matched": 532
+  },
+  {
+   "id": "us/indiana",
+   "bytes": 202772312,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.0,
+   "matched": 69
+  },
+  {
+   "id": "us/iowa",
+   "bytes": 134698235,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 42
+  },
+  {
+   "id": "us/kansas",
+   "bytes": 118381362,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.4,
+   "matched": 65
+  },
+  {
+   "id": "us/kentucky",
+   "bytes": 156030370,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.2,
+   "matched": 98
+  },
+  {
+   "id": "us/louisiana",
+   "bytes": 148064802,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.0,
+   "matched": 114
+  },
+  {
+   "id": "us/maine",
+   "bytes": 91357863,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.0,
+   "matched": 461
+  },
+  {
+   "id": "us/maryland",
+   "bytes": 217610775,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.8,
+   "matched": 1033
+  },
+  {
+   "id": "us/massachusetts",
+   "bytes": 312236634,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.0,
+   "matched": 484
+  },
+  {
+   "id": "us/michigan",
+   "bytes": 319080695,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.0,
+   "matched": 965
+  },
+  {
+   "id": "us/minnesota",
+   "bytes": 291344095,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.8,
+   "matched": 154
+  },
+  {
+   "id": "us/mississippi",
+   "bytes": 95411983,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.8,
+   "matched": 24
+  },
+  {
+   "id": "us/missouri",
+   "bytes": 201549532,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.2,
+   "matched": 508
+  },
+  {
+   "id": "us/montana",
+   "bytes": 101906606,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.0,
+   "matched": 18
+  },
+  {
+   "id": "us/nebraska",
+   "bytes": 101726749,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.1,
+   "matched": 21
+  },
+  {
+   "id": "us/nevada",
+   "bytes": 124322471,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.8,
+   "matched": 8
+  },
+  {
+   "id": "us/new-hampshire",
+   "bytes": 72916141,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.5,
+   "matched": 140
+  },
+  {
+   "id": "us/new-jersey",
+   "bytes": 165909671,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.7,
+   "matched": 416
+  },
+  {
+   "id": "us/new-mexico",
+   "bytes": 137098541,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 10
+  },
+  {
+   "id": "us/new-york",
+   "bytes": 499410897,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 10.9,
+   "matched": 1897
+  },
+  {
+   "id": "us/north-carolina",
+   "bytes": 431663932,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 8.5,
+   "matched": 628
+  },
+  {
+   "id": "us/north-dakota",
+   "bytes": 128534325,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.7,
+   "matched": 4
+  },
+  {
+   "id": "us/ohio",
+   "bytes": 328619342,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.1,
+   "matched": 708
+  },
+  {
+   "id": "us/oklahoma",
+   "bytes": 171124918,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.8,
+   "matched": 25
+  },
+  {
+   "id": "us/oregon",
+   "bytes": 255991471,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.2,
+   "matched": 836
+  },
+  {
+   "id": "us/pennsylvania",
+   "bytes": 351364480,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.1,
+   "matched": 133
+  },
+  {
+   "id": "us/puerto-rico",
+   "bytes": 74504757,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 48
+  },
+  {
+   "id": "us/rhode-island",
+   "bytes": 52587378,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 112
+  },
+  {
+   "id": "us/south-carolina",
+   "bytes": 166938621,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.4,
+   "matched": 232
+  },
+  {
+   "id": "us/south-dakota",
+   "bytes": 50915575,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 4
+  },
+  {
+   "id": "us/tennessee",
+   "bytes": 191881186,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.0,
+   "matched": 100
+  },
+  {
+   "id": "us/texas",
+   "bytes": 729276845,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 14.7,
+   "matched": 207
+  },
+  {
+   "id": "us/us-virgin-islands",
+   "bytes": 3122491,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.1,
+   "matched": 12
+  },
+  {
+   "id": "us/utah",
+   "bytes": 172455313,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.5,
+   "matched": 29
+  },
+  {
+   "id": "us/vermont",
+   "bytes": 46312860,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 26
+  },
+  {
+   "id": "us/virginia",
+   "bytes": 430147647,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 9.4,
+   "matched": 557
+  },
+  {
+   "id": "us/washington",
+   "bytes": 366579724,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.6,
+   "matched": 1763
+  },
+  {
+   "id": "us/west-virginia",
+   "bytes": 99501666,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.1,
+   "matched": 18
+  },
+  {
+   "id": "us/wisconsin",
+   "bytes": 296335841,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 7.0,
+   "matched": 431
+  },
+  {
+   "id": "us/wyoming",
+   "bytes": 96173272,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.2,
+   "matched": 7
+  },
+  {
+   "id": "ustecky",
+   "bytes": 112494411,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.1,
+   "matched": 35
+  },
+  {
+   "id": "utrecht",
+   "bytes": 99890942,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.0,
+   "matched": 1188
+  },
+  {
+   "id": "uzbekistan",
+   "bytes": 126054943,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.6,
+   "matched": 16
+  },
+  {
+   "id": "valencia",
+   "bytes": 141783030,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.9,
+   "matched": 207
+  },
+  {
+   "id": "vanuatu",
+   "bytes": 7905933,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.2,
+   "matched": 115
+  },
+  {
+   "id": "venezuela",
+   "bytes": 128990539,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.8,
+   "matched": 180
+  },
+  {
+   "id": "vestlandet",
+   "bytes": 258014451,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.2,
+   "matched": 8516
+  },
+  {
+   "id": "victoria",
+   "bytes": 245011606,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.1,
+   "matched": 691
+  },
+  {
+   "id": "vietnam",
+   "bytes": 334665177,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 6.3,
+   "matched": 193
+  },
+  {
+   "id": "volga-fed-district",
+   "bytes": 780220699,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 15.0,
+   "matched": 369
+  },
+  {
+   "id": "vysocina",
+   "bytes": 73684884,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.4,
+   "matched": 3
+  },
+  {
+   "id": "wales",
+   "bytes": 152012950,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.1,
+   "matched": 463
+  },
+  {
+   "id": "wallis-et-futuna",
+   "bytes": 620031,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.0,
+   "matched": 16
+  },
+  {
+   "id": "warminsko-mazurskie",
+   "bytes": 85812608,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.0,
+   "matched": 786
+  },
+  {
+   "id": "warwickshire",
+   "bytes": 24510649,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.6,
+   "matched": 24
+  },
+  {
+   "id": "west-midlands",
+   "bytes": 60047230,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.5,
+   "matched": 18
+  },
+  {
+   "id": "west-sussex",
+   "bytes": 50229307,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 309
+  },
+  {
+   "id": "west-yorkshire",
+   "bytes": 54644714,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 23
+  },
+  {
+   "id": "western-australia",
+   "bytes": 116669741,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.5,
+   "matched": 187
+  },
+  {
+   "id": "western-zone",
+   "bytes": 222995348,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.5,
+   "matched": 56
+  },
+  {
+   "id": "wielkopolskie",
+   "bytes": 160040097,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 3.4,
+   "matched": 94
+  },
+  {
+   "id": "wiltshire",
+   "bytes": 34784446,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.8,
+   "matched": 6
+  },
+  {
+   "id": "worcestershire",
+   "bytes": 20459280,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 0.5,
+   "matched": 18
+  },
+  {
+   "id": "xinjiang",
+   "bytes": 49305580,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 9
+  },
+  {
+   "id": "yemen",
+   "bytes": 43537855,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 72
+  },
+  {
+   "id": "yukon",
+   "bytes": 67298070,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.2,
+   "matched": 2
+  },
+  {
+   "id": "yunnan",
+   "bytes": 95204938,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 64
+  },
+  {
+   "id": "zachodniopomorskie",
+   "bytes": 98276645,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 2.3,
+   "matched": 1004
+  },
+  {
+   "id": "zambia",
+   "bytes": 252606498,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 5.5,
+   "matched": 5
+  },
+  {
+   "id": "zeeland",
+   "bytes": 44398742,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.1,
+   "matched": 2906
+  },
+  {
+   "id": "zhejiang",
+   "bytes": 91837935,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.9,
+   "matched": 1093
+  },
+  {
+   "id": "zimbabwe",
+   "bytes": 182243218,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.2,
+   "matched": 5
+  },
+  {
+   "id": "zlinsky",
+   "bytes": 53122056,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 1.0,
+   "matched": 9
+  },
+  {
+   "id": "zuid-holland",
+   "bytes": 213131495,
+   "timestamp": "2026-11-28T21:20:38Z",
+   "filter_seconds": 4.8,
+   "matched": 2923
+  }
+ ],
+ "region_ids": [
+  "act",
+  "afghanistan",
+  "albania",
+  "alberta",
+  "algeria",
+  "alps",
+  "alsace",
+  "american-oceania",
+  "andalucia",
+  "andorra",
+  "angola",
+  "anhui",
+  "antarctica",
+  "aquitaine",
+  "aragon",
+  "argentina",
+  "armenia",
+  "arnsberg-regbez",
+  "ashmore-cartier",
+  "asturias",
+  "austria",
+  "auvergne",
+  "azerbaijan",
+  "azores",
+  "bahamas",
+  "bangladesh",
+  "basse-normandie",
+  "bedfordshire",
+  "beijing",
+  "belarus",
+  "belgium",
+  "belize",
+  "benin",
+  "berkshire",
+  "berlin",
+  "bermuda",
+  "bhutan",
+  "bolivia",
+  "bosnia-herzegovina",
+  "botswana",
+  "bourgogne",
+  "brandenburg",
+  "bremen",
+  "bretagne",
+  "bristol",
+  "britain-and-ireland",
+  "buckinghamshire",
+  "bulgaria",
+  "burkina-faso",
+  "burundi",
+  "cambodia",
+  "cambridgeshire",
+  "cameroon",
+  "canary-islands",
+  "cantabria",
+  "cape-verde",
+  "castilla-la-mancha",
+  "castilla-y-leon",
+  "cataluna",
+  "central-african-republic",
+  "central-america",
+  "central-fed-district",
+  "central-zone",
+  "centre",
+  "centro",
+  "centro-oeste",
+  "ceuta",
+  "chad",
+  "champagne-ardenne",
+  "cheshire",
+  "chile",
+  "chongqing",
+  "christmas-island",
+  "chubu",
+  "chugoku",
+  "cocos-islands",
+  "colombia",
+  "comores",
+  "congo-brazzaville",
+  "congo-democratic-republic",
+  "cook-islands",
+  "coral-sea-islands",
+  "cornwall",
+  "corse",
+  "costa-rica",
+  "crimean-fed-district",
+  "croatia",
+  "cuba",
+  "cumbria",
+  "cyprus",
+  "dach",
+  "denmark",
+  "derbyshire",
+  "detmold-regbez",
+  "devon",
+  "djibouti",
+  "dolnoslaskie",
+  "dorset",
+  "drenthe",
+  "duesseldorf-regbez",
+  "durham",
+  "east-sussex",
+  "east-timor",
+  "east-yorkshire-with-hull",
+  "eastern-zone",
+  "ecuador",
+  "egypt",
+  "el-salvador",
+  "equatorial-guinea",
+  "eritrea",
+  "essex",
+  "estonia",
+  "ethiopia",
+  "extremadura",
+  "falklands",
+  "far-eastern-fed-district",
+  "faroe-islands",
+  "fiji",
+  "finland",
+  "flevoland",
+  "franche-comte",
+  "freiburg-regbez",
+  "friesland",
+  "fujian",
+  "gabon",
+  "galicia",
+  "gansu",
+  "gcc-states",
+  "gelderland",
+  "georgia",
+  "ghana",
+  "gloucestershire",
+  "greater-london",
+  "greater-manchester",
+  "greece",
+  "greenland",
+  "groningen",
+  "guadeloupe",
+  "guangdong",
+  "guangxi",
+  "guatemala",
+  "guernsey-jersey",
+  "guinea",
+  "guinea-bissau",
+  "guizhou",
+  "guyana",
+  "guyane",
+  "hainan",
+  "haiti-and-domrep",
+  "hamburg",
+  "hampshire",
+  "haute-normandie",
+  "heard-mcdonald",
+  "hebei",
+  "heilongjiang",
+  "henan",
+  "herefordshire",
+  "hertfordshire",
+  "hessen",
+  "hokkaido",
+  "honduras",
+  "hong-kong",
+  "hubei",
+  "hunan",
+  "hungary",
+  "iceland",
+  "ile-de-clipperton",
+  "ile-de-france",
+  "inner-mongolia",
+  "interior-admreg",
+  "iran",
+  "iraq",
+  "ireland-and-northern-ireland",
+  "island-admreg",
+  "islas-baleares",
+  "isle-of-man",
+  "isle-of-wight",
+  "isole",
+  "israel-and-palestine",
+  "ivory-coast",
+  "jamaica",
+  "java",
+  "jiangsu",
+  "jiangxi",
+  "jihocesky",
+  "jihomoravsky",
+  "jilin",
+  "jordan",
+  "kalimantan",
+  "kaliningrad",
+  "kansai",
+  "kanto",
+  "karlovarsky",
+  "karlsruhe-regbez",
+  "kazakhstan",
+  "kent",
+  "kenya",
+  "kiribati",
+  "kitikmeot",
+  "kivalliq",
+  "koeln-regbez",
+  "kootenay-admreg",
+  "kosovo",
+  "kralovehradecky",
+  "kujawsko-pomorskie",
+  "kyrgyzstan",
+  "kyushu",
+  "la-rioja",
+  "lancashire",
+  "languedoc-roussillon",
+  "laos",
+  "latvia",
+  "lebanon",
+  "leicestershire",
+  "lesotho",
+  "liaoning",
+  "liberecky",
+  "liberia",
+  "libya",
+  "liechtenstein",
+  "limburg",
+  "limousin",
+  "lincolnshire",
+  "lithuania",
+  "lodzkie",
+  "lorraine",
+  "lubelskie",
+  "lubuskie",
+  "luxembourg",
+  "macau",
+  "macedonia",
+  "madagascar",
+  "madrid",
+  "malawi",
+  "malaysia-singapore-brunei",
+  "maldives",
+  "mali",
+  "malopolskie",
+  "malta",
+  "maluku",
+  "manitoba",
+  "marshall-islands",
+  "martinique",
+  "mauritania",
+  "mauritius",
+  "mayotte",
+  "mazowieckie",
+  "mecklenburg-vorpommern",
+  "melilla",
+  "merseyside",
+  "mexico",
+  "micronesia",
+  "midi-pyrenees",
+  "mittelfranken",
+  "moldova",
+  "monaco",
+  "mongolia",
+  "montenegro",
+  "moravskoslezky",
+  "morocco",
+  "mozambique",
+  "muenster-regbez",
+  "murcia",
+  "myanmar",
+  "namibia",
+  "nauru",
+  "navarra",
+  "nepal",
+  "new-brunswick",
+  "new-caledonia",
+  "new-south-wales",
+  "new-zealand",
+  "newfoundland-and-labrador",
+  "nicaragua",
+  "niederbayern",
+  "niedersachsen",
+  "niger",
+  "nigeria",
+  "ningxia",
+  "niue",
+  "noord-brabant",
+  "noord-holland",
+  "norcal",
+  "nord-est",
+  "nord-norge",
+  "nord-ovest",
+  "nord-pas-de-calais",
+  "nordeste",
+  "norfolk",
+  "norfolk-island",
+  "norte",
+  "north-admreg",
+  "north-caucasus-fed-district",
+  "north-eastern-zone",
+  "north-korea",
+  "north-yorkshire",
+  "northamptonshire",
+  "northern-territory",
+  "northern-zone",
+  "northumberland",
+  "northwest-territories",
+  "nottinghamshire",
+  "nova-scotia",
+  "nusa-tenggara",
+  "oberbayern",
+  "oberfranken",
+  "oberpfalz",
+  "okanagan-admreg",
+  "olomoucky",
+  "ontario",
+  "opolskie",
+  "ostlandet",
+  "overijssel",
+  "oxfordshire",
+  "pais-vasco",
+  "pakistan",
+  "palau",
+  "panama",
+  "papua",
+  "papua-new-guinea",
+  "paraguay",
+  "pardubicky",
+  "pays-de-la-loire",
+  "peru",
+  "philippines",
+  "picardie",
+  "pitcairn-islands",
+  "plzensky",
+  "podkarpackie",
+  "podlaskie",
+  "poitou-charentes",
+  "polynesie-francaise",
+  "pomorskie",
+  "portugal",
+  "praha",
+  "prince-edward-island",
+  "provence-alpes-cote-d-azur",
+  "qikiqtaaluk",
+  "qinghai",
+  "quebec",
+  "queensland",
+  "reunion",
+  "rheinland-pfalz",
+  "rhone-alpes",
+  "romania",
+  "rutland",
+  "rwanda",
+  "saarland",
+  "sachsen",
+  "sachsen-anhalt",
+  "saint-helena-ascension-and-tristan-da-cunha",
+  "samoa",
+  "sao-tome-and-principe",
+  "saskatchewan",
+  "schleswig-holstein",
+  "schwaben",
+  "scotland",
+  "sea",
+  "senegal-and-gambia",
+  "serbia",
+  "seychelles",
+  "shaanxi",
+  "shandong",
+  "shanghai",
+  "shanxi",
+  "shikoku",
+  "shropshire",
+  "siberian-fed-district",
+  "sichuan",
+  "sierra-leone",
+  "slaskie",
+  "slovakia",
+  "slovenia",
+  "socal",
+  "solomon-islands",
+  "somalia",
+  "somerset",
+  "sorlandet",
+  "south-africa",
+  "south-australia",
+  "south-fed-district",
+  "south-korea",
+  "south-sudan",
+  "south-yorkshire",
+  "southcoast-admreg",
+  "southern-zone",
+  "sri-lanka",
+  "staffordshire",
+  "stredocesky",
+  "stuttgart-regbez",
+  "sud",
+  "sudan",
+  "sudeste",
+  "suffolk",
+  "sul",
+  "sulawesi",
+  "sumatra",
+  "suriname",
+  "surrey",
+  "svalbard-janmayen",
+  "swaziland",
+  "sweden",
+  "swietokrzyskie",
+  "switzerland",
+  "syria",
+  "taiwan",
+  "tajikistan",
+  "tanzania",
+  "tasmania",
+  "thailand",
+  "thueringen",
+  "tianjin",
+  "tibet",
+  "togo",
+  "tohoku",
+  "tokelau",
+  "tonga",
+  "trondelag",
+  "tuebingen-regbez",
+  "tunisia",
+  "turkey",
+  "turkmenistan",
+  "tuvalu",
+  "tyne-and-wear",
+  "uganda",
+  "ukraine",
+  "unterfranken",
+  "ural-fed-district",
+  "uruguay",
+  "us-midwest",
+  "us-northeast",
+  "us-pacific",
+  "us-south",
+  "us-west",
+  "us/alabama",
+  "us/alaska",
+  "us/arizona",
+  "us/arkansas",
+  "us/colorado",
+  "us/connecticut",
+  "us/delaware",
+  "us/district-of-columbia",
+  "us/florida",
+  "us/georgia",
+  "us/hawaii",
+  "us/idaho",
+  "us/illinois",
+  "us/indiana",
+  "us/iowa",
+  "us/kansas",
+  "us/kentucky",
+  "us/louisiana",
+  "us/maine",
+  "us/maryland",
+  "us/massachusetts",
+  "us/michigan",
+  "us/minnesota",
+  "us/mississippi",
+  "us/missouri",
+  "us/montana",
+  "us/nebraska",
+  "us/nevada",
+  "us/new-hampshire",
+  "us/new-jersey",
+  "us/new-mexico",
+  "us/new-york",
+  "us/north-carolina",
+  "us/north-dakota",
+  "us/ohio",
+  "us/oklahoma",
+  "us/oregon",
+  "us/pennsylvania",
+  "us/puerto-rico",
+  "us/rhode-island",
+  "us/south-carolina",
+  "us/south-dakota",
+  "us/tennessee",
+  "us/texas",
+  "us/us-virgin-islands",
+  "us/utah",
+  "us/vermont",
+  "us/virginia",
+  "us/washington",
+  "us/west-virginia",
+  "us/wisconsin",
+  "us/wyoming",
+  "ustecky",
+  "utrecht",
+  "uzbekistan",
+  "valencia",
+  "vanuatu",
+  "venezuela",
+  "vestlandet",
+  "victoria",
+  "vietnam",
+  "volga-fed-district",
+  "vysocina",
+  "wales",
+  "wallis-et-futuna",
+  "warminsko-mazurskie",
+  "warwickshire",
+  "west-midlands",
+  "west-sussex",
+  "west-yorkshire",
+  "western-australia",
+  "western-zone",
+  "wielkopolskie",
+  "wiltshire",
+  "worcestershire",
+  "xinjiang",
+  "yemen",
+  "yukon",
+  "yunnan",
+  "zachodniopomorskie",
+  "zambia",
+  "zeeland",
+  "zhejiang",
+  "zimbabwe",
+  "zlinsky",
+  "zuid-holland"
+ ],
+ "timings": {
+  "filter_seconds": 2246.8,
+  "collect_seconds": 14.9
+ },
+ "min_free_disk_bytes": 84657803264,
+ "regions_total": 520,
+ "no_position": 0,
+ "timestamp_osm_base": "2026-11-28T21:20:38Z",
+ "timestamp_newest": "2026-11-28T21:20:38Z",
+ "kinds": {
+  "node": 209776,
+  "way": 19353,
+  "relation": 1662
+ },
+ "output": {
+  "elements": 230791,
+  "antimeridian_skipped": 0,
+  "cells": 4617,
+  "bytes_total": 87028737,
+  "bytes_max": 1973661,
+  "gzip_bytes_total": 9953763,
+  "gzip_bytes_max": 129178,
+  "elements_max": 4510,
+  "elements_median": 5,
+  "index_bytes": 186418,
+  "index_gzip_bytes": 31111
+ },
+ "guard": {
+  "status": "ok",
+  "previous_elements": 232408,
+  "problems": []
+ },
+ "site_files": 4621,
+ "runtime_seconds": 19572.6,
+ "client": {
+  "requests": 521,
+  "bytes": 111227387786,
+  "download_seconds": 17304.685784626014,
+  "pause_seconds": 2600.0,
+  "throttle_events": 0,
+  "throttle_wait_seconds": 0.0,
+  "error_retries": 0,
+  "error_wait_seconds": 0.0,
+  "largest_bytes": 6290999731
+ }
+}
